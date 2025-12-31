@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "79e598b77a1c35cb212730fad790bbf4",
+    "content-hash": "ae36bd5ae4f43d9ae2edb6a041d9684d",
     "packages": [
         {
             "name": "ajthinking/archetype",
@@ -4521,6 +4521,59 @@
                 }
             ],
             "time": "2025-12-03T18:32:28+00:00"
+        },
+        {
+            "name": "statamic/eloquent-driver",
+            "version": "v4.35.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/statamic/eloquent-driver.git",
+                "reference": "e5fdedbff1bb2802678e047c5020ee5db4611182"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/statamic/eloquent-driver/zipball/e5fdedbff1bb2802678e047c5020ee5db4611182",
+                "reference": "e5fdedbff1bb2802678e047c5020ee5db4611182",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.1",
+                "statamic/cms": "^5.68"
+            },
+            "require-dev": {
+                "doctrine/dbal": "^3.8",
+                "laravel/pint": "^1.0",
+                "orchestra/testbench": "^8.28 || ^9.6.1 || ^10.0",
+                "phpunit/phpunit": "^10.5.35 || ^11.0",
+                "spatie/laravel-ray": "^1.40"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Statamic\\Eloquent\\ServiceProvider"
+                    ]
+                },
+                "statamic": {
+                    "name": "Eloquent Driver",
+                    "description": "Allows you to store Statamic data in a database."
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Statamic\\Eloquent\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Allows you to store Statamic data in a database.",
+            "support": {
+                "issues": "https://github.com/statamic/eloquent-driver/issues",
+                "source": "https://github.com/statamic/eloquent-driver/tree/v4.35.2"
+            },
+            "time": "2025-12-12T09:38:43+00:00"
         },
         {
             "name": "statamic/stringy",
