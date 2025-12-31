@@ -1,0 +1,48 @@
+# Environment files
+.env
+.env.backup
+.env.production
+.env.*.local
+
+# Laravel
+/vendor
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/public/vendor
+/storage/*.key
+/storage/pail
+/bootstrap/cache/*.php
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+.phpunit.result.cache
+/.phpunit.cache
+/coverage
+
+# IDEs and Editors
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+.phpactor.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Laravel local dev tools
+/.ddev
+Homestead.json
+Homestead.yaml
+/auth.json
+
+# Composer
+composer.phar
